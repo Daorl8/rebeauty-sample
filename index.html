@@ -48,14 +48,14 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 @media print{ .js .reveal{ opacity:1; transform:none; transition:none; } }
 /* ===== /sample_base ===== */
 
-/* 리뷰티 · 「Rouge Editorial」 — 사진을 화면 가득 배경으로 깔고 흰 투명 그라데이션 위에 Cormorant Garamond 영문 큰 제목 · 한글은 Pretendard 작게 · 사장님 빨강(인스타 원색)을 벽돌 로즈 #A8433A로 낮춰 라벨 · 선 · 메인 버튼에만 · 나머지는 흰 · 먹 · 모서리 0 */
+/* 리뷰티 · 「Rouge Editorial」 — 사진을 화면 가득 배경으로 깔고 흰 투명 그라데이션 위에 Cormorant Garamond 영문 큰 제목 · 한글은 Pretendard 작게 · 사장님 빨강(인스타 원색)을 선홍 글자 #C8314B(흰 5.25 · 연회색 4.84 · 연분홍 4.7) · 버튼 #D23C55(흰 글자 4.65) + 옅은 선홍 #EE6B7D(선 · 장식)로 낮춰 라벨 · 선 · 메인 버튼에만 · 나머지는 흰 · 먹 · 모서리 0 */
 @font-face{ font-family:"RB Serif"; src:url("rb-cormorant.woff2") format("woff2"); font-weight:300 600; font-style:normal; font-display:swap; }
 @font-face{ font-family:"RB Serif"; src:url("rb-cormorant-i.woff2") format("woff2"); font-weight:300 600; font-style:italic; font-display:swap; }
 @font-face{ font-family:"RB Ko"; src:url("rb-pretendard.woff2") format("woff2"); font-weight:300 700; font-display:swap; }
 :root{
-  --paper:#FFFFFF; --mist:#F7F5F5; --blush:#F8EEEC; --line:#E6E3E3; --line2:#D2CDCD;
+  --paper:#FFFFFF; --mist:#F7F5F5; --blush:#FDF1F3; --line:#E6E3E3; --line2:#D2CDCD;
   --ink:#1E1E1E; --body:#3C3C3C; --mute:#626262;
-  --red:#A8433A; --red-hair:rgba(168,67,58,.45);
+  --red:#C8314B; --red-fill:#D23C55; --red-soft:#EE6B7D; --red-hair:rgba(238,107,125,.55);
   --ko:"RB Ko",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --en:"RB Serif","RB Ko",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --gut:clamp(20px,5vw,72px); --max:1240px;
@@ -65,12 +65,12 @@ body{ background:var(--paper); color:var(--body); font-family:var(--ko); font-si
 .en, .tag-en, .sig .no, .sig .secret, .acad-list .n, .copy{ font-variant-numeric:lining-nums; }
 .en{ font-family:var(--en); font-weight:300; letter-spacing:.005em; }
 .label{ display:inline-flex; align-items:center; gap:12px; font-size:.74rem; font-weight:600; letter-spacing:.28em; text-transform:uppercase; color:var(--red); }
-.label::before{ content:""; width:28px; height:1px; background:var(--red); }
+.label::before{ content:""; width:28px; height:1px; background:var(--red-soft); }
 
 /* 버튼 */
 .btn{ display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 26px; border:1px solid var(--ink); font-size:.98rem; font-weight:600; letter-spacing:.02em; color:var(--ink); background:transparent; white-space:nowrap; transition:background-color .25s ease, color .25s ease, border-color .25s ease; }
-.btn.main{ background:var(--red); border-color:var(--red); color:#FFFFFF; --focus:#1E1E1E; }
-@media (hover:hover){ .btn:hover{ background:var(--ink); color:#FFFFFF; } .btn.main:hover{ background:#8E372F; border-color:#8E372F; } }
+.btn.main{ background:var(--red-fill); border-color:var(--red-fill); color:#FFFFFF; --focus:#1E1E1E; }
+@media (hover:hover){ .btn:hover{ background:var(--ink); color:#FFFFFF; } .btn.main:hover{ background:#B92F47; border-color:#B92F47; } }
 .btns{ display:flex; flex-wrap:wrap; gap:10px; }
 
 /* 헤더 */
@@ -237,7 +237,7 @@ html:not(.js) .hero picture img{ transform:none; }
 .quick a{ display:flex; align-items:center; justify-content:center; min-height:56px; font-size:.95rem; font-weight:600; color:var(--ink); white-space:nowrap; }
 .quick a:focus-visible{ outline-offset:-5px; }
 .quick a + a{ border-left:1px solid var(--line2); }
-.quick a.main{ background:var(--red); color:#FFFFFF; --focus:#FFFFFF; }
+.quick a.main{ background:var(--red-fill); color:#FFFFFF; --focus:#FFFFFF; }
 @media (min-width:1080px){ .quick{ display:none; } }
 @media print{ .quick, .site-head{ display:none; } }
 </style>
