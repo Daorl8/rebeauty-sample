@@ -110,6 +110,7 @@ html:not(.js) .hero picture img{ transform:none; }
 .hero .tag-en{ margin-top:18px; font-family:var(--en); font-style:italic; font-size:clamp(1.3rem,2.6vw,1.75rem); line-height:1.35; color:var(--ink); }
 .hero .lead{ margin-top:8px; color:var(--body); }
 .hero .btns{ margin-top:26px; }
+@media (min-width:600px) and (max-width:899.98px){ .hero-in{ padding-bottom:calc(56px + 24px + env(safe-area-inset-bottom)); } } /* 하단 바 위로(900–1079는 가운데 정렬이라 여유 있음) */
 @media (max-width:599.98px){
   .hero-in{ padding-top:14px; padding-bottom:calc(56px + 24px + env(safe-area-inset-bottom)); } /* 하단 바 위로 */
   .hero .label{ font-size:.66rem; letter-spacing:.2em; gap:10px; }
@@ -157,7 +158,6 @@ html:not(.js) .hero picture img{ transform:none; }
 .sig h3 .en{ display:block; font-size:clamp(2.4rem,6vw,4.6rem); line-height:1; }
 .sig h3 .ko{ display:block; margin-top:12px; font-size:.98rem; font-weight:600; letter-spacing:.02em; color:var(--red); }
 .sig .txt{ margin-top:18px; max-width:30em; }
-.sig .txt strong{ font-weight:600; color:var(--ink); }
 .sig .secret{ display:inline-block; margin-top:12px; padding:6px 14px; border:1px solid var(--red-hair); font-size:1.05rem; font-weight:600; color:var(--ink); }
 .sig .secret .en{ font-style:italic; font-weight:500; font-size:1.25rem; }
 @media (min-width:900px){
@@ -455,7 +455,7 @@ html:not(.js) .hero picture img{ transform:none; }
       <a href="https://www.instagram.com/_re_beauty/" target="_blank" rel="noopener">인스타그램</a>
       <a href="https://blog.naver.com/gpjin3197" target="_blank" rel="noopener">블로그</a>
       <a href="https://smartstore.naver.com/rebeautypick" target="_blank" rel="noopener">스마트스토어</a>
-      <a href="https://m.place.naver.com/place/1288051841" target="_blank" rel="noopener">네이버 플레이스</a>
+      <a href="https://map.naver.com/p/entry/place/1288051841" target="_blank" rel="noopener">네이버 플레이스</a>
     </p>
     <p class="copy" lang="en">© Re beauty</p>
   </div>
